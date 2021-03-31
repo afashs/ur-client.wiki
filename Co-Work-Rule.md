@@ -1,4 +1,4 @@
-# 4조가 함께하는 방법
+# 9조가 함께하는 방법
 
 ## 1. project task card rules
 
