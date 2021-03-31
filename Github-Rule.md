@@ -4,8 +4,9 @@
 
 ### 브랜치 종류
 
-- `master` : 바로 시연을 할 수 있는, 버그가 없이 작동하는 최신 버전 코드입니다. 오직 `release` 브랜치에서 PR을 보낼 수 있습니다.
-  - `dev` : 각 `feature_something_#123`브랜치를 통합하고 `master`브랜치에 올릴 수 있는 지 확인합니다
+- `master` : 문서화되어있는 브런치입니다. 첫인상을 위하여 정식코드는 다른 브런치를 사용합니다.
+- `release` : 바로 시연을 할 수 있는, 버그가 없이 작동하는 최신 버전 코드입니다. 오직 `dev` 브랜치에서 PR을 보낼 수 있습니다.
+  - `dev` : 각 `feature_something_#123`브랜치를 통합하고 `release`브랜치에 올릴 수 있는 지 확인합니다
     - `feature_somting_#123` : 각 페이지에서 feature를 분리해서 개발을 하는 브랜치입니다.
 
 > :warning: PUSH는 `feature_*_#issue_number` 브랜치로만 할 수 있습니다.

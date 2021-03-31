@@ -2,8 +2,8 @@
 
 ## 1. project task card rules
 
-- [frontend kanban](https://github.com/codestates/exitGiftShop-client/projects/1)
-- [backend kanban](https://github.com/codestates/exitGiftShop-server/projects/1)
+- [frontend kanban](https://github.com/codestates/urtest-client/projects/1)
+- [backend kanban](https://github.com/codestates/urtest-server/projects/1)
 
 ### taskcard template
 ```md
@@ -19,8 +19,6 @@
   - `assign`, `label`을 사용하여 이슈를 분류합니다
   - `doing section`으로 카드를 배치하여 본인의 작업중인 이슈를 공유합니다
   - 완료된 경우 `review section`으로 카드를 배치하고 `linked pr`을 필요에 따라 추가합니다
-  - 리뷰를 완료하였거나 필요없는 경우 `done section`으로 카드를 배치하고 `issue close` 합니다
-  - 보류 혹은 진행이 어려운 상황에는 `pending section`으로 카드를 배치합니다
 
 ## 2. meeting
 
@@ -29,14 +27,17 @@
 - stand down meeting 10:00PM
   - 목표의 달성여부, 이슈를 쉐어링 하고, 소감을 공유합니다.
 
-## 3. 명세서
+## 3. Coding-Convention
+- 기본적으로 `eslint`와 `prettier`를 따릅니다.
+  - `rc`파일을 공유하여 같은 기조의 코드를 작성합니다.
+- 추가적인 컨벤션은 구두협의합니다.
 
-- API 명세서는 `REST API`를 기반으로 합니다.
-- API 명세는 서버 `docs` location 에 작성합니다.
+## 4. 명세서
 
-> 예) `localhost:4000/docs`
+- 각종 명세서는 `Wiki`에 작성 합니다.
 
-## 4. cooperation
+
+## 5. cooperation
 
 - stand up meeting 이후 팀장은 `slack`을 통해 진행상황을 보고합니다
 
