@@ -6,23 +6,25 @@
   </ul>
 </details>
 
-<!-- <details>
+<details>
   <summary> :call_me_hand: <b>Ground Rule</b> </summary>
   <ul>
-    <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki/Commit-Convention">
+    <li> <a href="https://github.com/codestates/urtest-client/wiki/Commit-Convention">
            :classical_building: <b> Commit Convention </b>
          </a>
     </li>
-    <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki/Github-Rule">
+    <li> <a href="https://github.com/codestates/urtest-client/wiki/Github-Rule">
            ⛹️‍♀️<b> Github Rule </b>
          </a>
     </li>
-        <li> <a href="https://github.com/codestates/exitGiftShop-client/wiki/Co-Work-Rule">
+        <li> <a href="https://github.com/codestates/urtest-client/wiki/Co-Work-Rule">
            🌝<b> Co-Work Rule </b>
          </a>
     </li>
   </ul>
 </details>
+
+<!-- 
 
 <details>
   <summary>🙄 <b> 고민 내용 </b></summary>
@@ -35,7 +37,6 @@
     <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/responsive-design">반응형 페이지?? 디자인??</a></li>
   </ul>
 </details>
-
 
 <details>
   <summary>:telescope: <b>회고</b></summary>
