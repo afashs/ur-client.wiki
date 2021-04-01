@@ -50,8 +50,8 @@
 
 <!-- [:package: <b>Feature List</b>]() -->
 
-[🗄 <b>Database Scheme</b>]()
+<!-- [🗄 <b>Database Scheme</b>]() -->
 
-[:hammer_and_wrench: <b>System Architecture</b>]()
+[:hammer_and_wrench: <b>System Architecture</b>](https://github.com/codestates/urtest-client/wiki/SystemArchitecture)
 
-[📘 <b>Api Docs</b>]()
+<!-- [📘 <b>Api Docs</b>]() -->
