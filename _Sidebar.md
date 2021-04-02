@@ -28,7 +28,7 @@
 <details>
   <summary>🙄 <b> 고민 내용 </b></summary>
   <ul>
-    <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/Schema-tools(Aquery-Tool-vs-Dbdiagram)">Schema-tools(Aquery-Tool-vs-Dbdiagram)</a></li>
+    <!-- <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/Schema-tools(Aquery-Tool-vs-Dbdiagram)">Schema-tools(Aquery-Tool-vs-Dbdiagram)</a></li> -->
   </ul>
 </details>
 
