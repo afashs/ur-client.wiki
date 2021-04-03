@@ -50,7 +50,7 @@
 
 <!-- [:package: <b>Feature List</b>]() -->
 
-<!-- [🗄 <b>Database Scheme</b>]() -->
+[🗄 <b>Database Scheme</b>](https://github.com/codestates/urtest-client/wiki/DatabaseScheme)
 
 [:hammer_and_wrench: <b>System Architecture</b>](https://github.com/codestates/urtest-client/wiki/SystemArchitecture)
 

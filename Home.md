@@ -13,7 +13,7 @@
     <a href="https://github.com/codestates/urtest-client/wiki/SystemArchitecture">:hammer_and_wrench: System Architecture   </a>
     <br />
     <a href="https://github.com/codestates/urtest-client/wiki/FeatureFlow">:package: Feature List   </a>
-    <!-- <a href="https://github.com/codestates/exitGiftShop-client/wiki/Database-Scheme">🗄 Database Scheme   </a> -->
+    <a href="https://github.com/codestates/urtest-client/wiki/DatabaseScheme">🗄 Database Scheme   </a>
     <!-- <a href="https://github.com/codestates/exitGiftShop-client/wiki/Work-Flow">🌈  Feature Work Flow   </a> -->
     <!-- <a href="https://back.exitgift.shop:4000/docs/">📘 Api Docs</a> -->
     <!-- <a href="https://www.miricanvas.com/v/1b33h1">📗 발표 자료   </a> -->
