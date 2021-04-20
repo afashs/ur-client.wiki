@@ -2,7 +2,7 @@
 <p align="center">
     <img alt="Documentation" src="https://img.shields.io/badge/documentation-yes-brightgreen.svg" />
     <img alt="node" src="https://img.shields.io/badge/node-14.16.0-brightgreen" />
-    <img alt="typescript" src="https://img.shields.io/badge/typesctipr-4.2.3-blue" />
+    <img alt="typescript" src="https://img.shields.io/badge/typescript-4.2.3-blue" />
 </p>
 
 > ✏ 심리테스트 & 이상형월드컵
