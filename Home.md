@@ -2,9 +2,10 @@
 <p align="center">
     <img alt="Documentation" src="https://img.shields.io/badge/documentation-yes-brightgreen.svg" />
     <img alt="node" src="https://img.shields.io/badge/node-14.16.0-brightgreen" />
+    <img alt="typescript" src="https://img.shields.io/badge/typescript-4.2.3-blue" />
 </p>
 
-> ✏ 심리테스트 & 이상형월드컵
+## ✏ 심리테스트 & 이상형월드컵 서비스입니다. 근데 이제 틴더게임을 곁들인...
   <p align="center">
     <a href="https://urtest.shop">🏠 Homepage   </a>
     <!-- <a href="https://youtu.be/uBEj5ZkDewI">📺  시연 영상   </a> -->
@@ -25,7 +26,7 @@
 
 프로젝트 주제를 정하기 위해 줌에서 만난 9조. 새로운 스택과 기술은 오케이! 그런데 아이디어를 낼수록 점점 재미없는 아이디어들 뿐...
 
-이렇게 된거 이상형 월드컵에 심리테스트도 함께 만들어서 공부도 하고 재미도 챙겨보자!! 👊
+이렇게 된거 이상형 월드컵에 밸런스게임도 함께 만들어서 공부도 하고 재미도 챙겨보자!! 👊
 
 ### 기술 스택
 
