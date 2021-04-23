@@ -48,7 +48,7 @@
 
 [🌈 <b>Feature Work Flow</b>](https://github.com/codestates/urtest-client/wiki/FeatureFlow)
 
-[:package: <b>Feature List</b>](https://github.com/codestates/urtest-client/wiki/FeatureFlow)
+<!-- [:package: <b>Feature List</b>](https://github.com/codestates/urtest-client/wiki/FeatureFlow) -->
 
 [🗄 <b>Database Scheme</b>](https://github.com/codestates/urtest-client/wiki/DatabaseScheme)
 
