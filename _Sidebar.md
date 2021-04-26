@@ -28,7 +28,7 @@
 <details>
   <summary>🙄 <b> 고민 내용 </b></summary>
   <ul>
-    <!-- <li><a href="https://github.com/codestates/exitGiftShop-client/wiki/Schema-tools(Aquery-Tool-vs-Dbdiagram)">Schema-tools(Aquery-Tool-vs-Dbdiagram)</a></li> -->
+    <li><a href="https://velog.io/@rollo/%EC%99%9C-TypeScript%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%A0%EA%B9%8C">왜 typescript를 사용할까?</a></li>
   </ul>
 </details>
 
