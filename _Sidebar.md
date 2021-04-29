@@ -2,7 +2,7 @@
 <details>
   <summary>:spiral_calendar: <b>Daily Scrum</b></summary>
   <ul>
-    <li><a href="https://github.com/afashs/ur-client/projects/2">devLog</a></li>
+    <li><a href="https://github.com/codestates/urtest-client/projects/2">devLog</a></li>
   </ul>
 </details>
 
